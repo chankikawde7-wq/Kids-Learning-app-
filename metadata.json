@@ -1,0 +1,6 @@
+{
+  "name": "LumiKids AI",
+  "description": "An educational ecosystem for children with AI tutoring, gamified learning, parental tracking, and progress reporting powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
